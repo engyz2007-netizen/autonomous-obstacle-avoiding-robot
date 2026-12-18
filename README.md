@@ -49,6 +49,10 @@ The project was tested in Tinkercad Circuits using different obstacle-distance s
 - Both sides blocked.
 - Changing obstacle distances during simulation.
 
+ ## Project Circuit
+
+![Autonomous Robot Circuit](robot-circuit.png)
+
 ## Author
 Computer and Systems Engineering Student
 
